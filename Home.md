@@ -21,7 +21,7 @@
 [PicoCTF](https://picoctf.com)<p>
 [Explotation Education](https://exploit.education/)<p>
 [Root in Jail](http://ctf.rootinjail.com)<p>
-[CMD Challenge](https://cmdchallenge.com)<p<p>>
+[CMD Challenge](https://cmdchallenge.com)<p>
 [Try Hack Me](https://tryhackme.com/)<p>
 [Hacking-Lab](https://www.hacking-lab.com/index.html)<p>
 [PWNABLE](https://pwnable.kr/play.php)<p>
